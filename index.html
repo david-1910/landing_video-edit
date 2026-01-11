@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <title>Создание видео роликов</title>
+</head>
+<body>
+
+    <!-- -Шапка- -->
+
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="header__columns">
+                    <div class="header__column">
+                        <div class="header__logo">
+                            <a href="#">
+                                <img src="./images/logo.png" alt="logo">
+                            </a>
+                            <div class="header__contact">
+                                <a href="tel:+79626846545">+7(962)684-65-45</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="header__column">
+                        <div class="header__search-wrap">
+                            <input class="header__search" type="search" placeholder="Поиск..." name="search" id="search">
+                        </div>
+                        <nav class="nav">
+                            <ul class="nav__list">
+                                <li class="nav__item">
+                                    <a class="nav__link">ВИДЕОРОЛИКИ</a>
+                                    <ul class="nav__dropdown">
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеоролик для сайта</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">СОЗДАНИЕ РОЛИКОВ REELS</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеопрезентация</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеоролик для выставки</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Интерактивное видео</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Корпоративный фильм</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Обучающий видеоролик</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОПОРТФОЛИО | ВИДЕОВИЗИТКА</a>
+                                        </li>
+                                    </ul>
+                                </li> 
+                                <li class="nav__item">
+                                    <a class="nav__link">Видеомонтаж</a>
+                                    <ul class="nav__dropdown">
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОМОНТАЖ НА ЗАКАЗ</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОМОНТАЖ ONLINE</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОМОНТАЖ 24 (срочно)</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОМОНТАЖ ПУТЕШЕСТВИЙ</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОРОЛИК НА ЮБИЛЕЙ</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОМОНТАЖ СВАДЬБЫ</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ФИЛЬМ О СЕМЬЕ</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ПАМЯТНЫЙ РОЛИК</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav__item">
+                                    <a class="nav__link">ВИДЕОСЪЁМКА</a>
+                                    <ul class="nav__dropdown">
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">РЕКЛАМНАЯ ВИДЕОСЪЁМКА</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">ВИДЕОСЪЁМКА МЕРОПРИЯТИЙ</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеосъёмка корпоратива</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеосъёмка концертов и шоу</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">АЭРОСЪЁМКА В СПб</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеосъёмка свадьбы</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеосъёмка Юбилея</a>
+                                        </li>
+                                        <li class="nav__dropdown-list">
+                                            <a class="nav__link" href="#">Видеосъёмка выпускного</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav__item">
+                                    <a class="nav__link" href="#">ПОРТФОЛИО</a>
+                                </li>
+                                <li class="nav__item">
+                                    <a class="nav__link" href="#">ПРАЙС</a>
+                                </li>
+                                <li class="nav__item">
+                                    <a class="nav__link" href="#">БРИФ</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- -Слайд-Баннер- -->
+
+        <section class="section__intro">
+                <div class="intro">
+                    <!-- -Слайдер- -->
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="./images/intro-img/slide1.jpg" alt="slide1">
+                                <div class="slide-text">
+                                    <a class="slide-text-title" href="#">ВИДЕОСЪЁМКА <br> </a>
+                                    <a class="slide-text-subtitle" href="#">Заказ видеооператора. Многокамерная видеосъемка. Видеосъёмка рекламы</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/intro-img/slide2.jpg" alt="slide1">
+                                <div class="slide-text">
+                                    <a class="slide-text-title" href="#">МОНТАЖ ВИДЕО <br> </a>
+                                    <a class="slide-text-subtitle" href="#">Создадим яркий видеоролик. Уберём лишнее оставив главное!</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/intro-img/slide3.jpg" alt="slide1">
+                                <div class="slide-text">
+                                    <a class="slide-text-title" href="#">Интерактивное видео <br> </a>
+                                    <a class="slide-text-subtitle" href="#">Создание интерактивных видеороликов, видеокурсов и тренингов. Видеомаркетинг для магазинов</a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/intro-img/slide1.jpg" alt="slide1">
+                                <div class="slide-text">
+                                    <a class="slide-text-title" href="#">МОНТАЖ ВИДЕО <br> </a>
+                                    <a class="slide-text-subtitle" href="#">Срочный видеомантаж. Готовый ролик за 24 часов.</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- -Стрелки -->
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                        <!-- -Точки -->
+                    <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- -Секция Создание сайта- -->
+
+        <section class="section__vidcreate">
+            <div class="container">
+                <div class="vidcreate">
+                    <div class="dash"></div>
+                    <div class="vidcreate__title">
+                        <h1>СОЗДАНИЕ ВИДЕОРОЛИКОВ</h1>
+                        <div class="vidcreate__columns">
+                            <div class="vidcreate__column">
+                                <div class="vidcreate__column-disc">
+                                    <p>
+                                        Видеостудия VIDEOMONTAGE24 предлагает услуги по  видеосъёмке мероприятий, созданию рекламных роликов и фильмов, видеомонтажу и обработке видео на заказ.
+                                    </p>
+                                    <br>
+                                    <p>
+                                        Мы работаем с 2008 года, приобретённый опыт и индивидуальный подход к каждому проекту позволяют нам выполнять полный спектр услуг по созданию видео с максимальным качеством. Заказав создание рекламного видеоролика, Вы быстро установите контакт со своей целевой аудиторией.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="vidcreate__column">
+                                <div class="vidcreate__column-player">
+                                    <iframe width="560" height="315" 
+                                            src="https://www.youtube.com/embed/gSX5-Jn5Hk8" 
+                                            title="YouTube video player" 
+                                            frameborder="0" 
+                                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                            allowfullscreen>
+                                    </iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -Секция услуг- -->
+        <section class="section__services">
+            <div class="container">
+                <div class="services">
+                    <div class="services__grid">
+
+                        <div class="service__item">
+                            <a href="#">
+                                <img src="./images/services/services-1.png" alt="Рекламный ролик">
+                                <p>Рекламный видеоролик для сайта</p>
+                            </a>
+                        </div>
+
+                        <div class="service__item">
+                            <a href="#">
+                                <img src="./images/services/services-2.png" alt="Выставка">
+                                <p>Видеоролик для выставки</p>
+                            </a>
+                        </div>
+
+                        <div class="service__item">
+                            <a href="#">
+                                <img src="./images/services/services-3.png" alt="Обучение">
+                                <p>Обучающий видеоролик</p>
+                            </a>
+                        </div>
+
+                        <div class="service__item">
+                            <a href="#">
+                                <img src="./images/services/services-4.png" alt="Презентация">
+                                <p>Видеопрезентация</p>
+                            </a>
+                        </div>
+
+                        <div class="service__item">
+                            <a href="#">
+                                <img src="./images/services/services-5.png" alt="Фильм">
+                                <p>Корпоративный фильм</p>
+                            </a>
+                        </div>
+
+                        <div class="service__item">
+                            <a href="#">
+                                <img src="./images/services/services-6.png" alt="Интерактив">
+                                <p>Интерактивное видео</p>  
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -Секция услуги видеомонтажа- -->
+
+        <section class="section__videdit">
+            <div class="container">
+                <div class="videdit">
+                    <div class="dash"></div>
+                    <div class="videdit__header">
+                        <h1>УСЛУГИ ВИДЕОМОНТАЖА</h1>
+                    </div>
+                    <div class="videdit__columns">
+                        <div class="videdit__column">
+                            <div class="videdit__column-text">
+                                <p class="colored__title">Монтаж видео для бизнеса</p>
+                                <p class="videdit__column-disc">
+                                    Видеомонтаж для бизнеса актуален если хотите заказать создание видеоролика из своих фото-видеоматериалов, или нужно модернизировать уже имеющийся ролик. Пришлите нам на электронную почту <a class="default__link" href="mailto:9846545@mail.ru">9846545@mail.ru</a> ссылку на материалы которые планируете использовать в ролике (фото, видео, тексты), мы изучим и свяжемся с Вами в ближайшее время.
+                                    <br> <br> 
+                                    Если у Вас нет качественных исходников, мы проведём видеосъёмку или подберём материал из стоковых библиотек.
+                                </p>
+                            </div>
+                            <div class="videdit__column-img">
+                                <img src="./images/films/films-1.jpg" alt="">
+                            </div>
+                        </div>
+                        <div class="videdit__column">
+                            <div class="videdit__column-text">
+                                <p class="colored__title">Видеомонтаж частных роликов</p>
+                                <p class="videdit__column-disc">
+                                    Разрозненные видеофрагменты и фотографии Ваших путешествий, праздников и событий, мы объединим в динамичные видеоролики и яркие фильмы, которые Вы точно будите пересматривать с друзьями и родственниками. У нас можно <a href="#" class="default__link">заказать фильм об истории семьи</a>, в котором мы расскажем о Вашем роде или конкретном человеке, <a href="#" class="default__link">видеомонтаж роликов и фильмов о путешествиях</a>, создание ролика на День Рождения и <a href="#" class="default__link">фильм на юбилей</a>. 
+                                    <br> <br> 
+                                    Мы отсортируем полезный материал и красиво оформим Ваш ролик. Заказав видеомонтаж у нас, Вы получите полный спектр профессиональных видеоуслуг от написания сценария и видеосъёмки, до видеомонтажа и графического оформления видео.
+                                </p>
+                            </div>
+                            <div class="videdit__column-img">
+                                <img src="./images/films/films-2.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -Доп усллуги- -->
+        
+        <section class="section__extraservices">
+            <div class="container">
+                <div class="extraservices">
+                    <div class="extraservices__grid">
+
+                        <div class="extraservice__item">
+                            <a href="#">
+                                <img src="./images/extra-services/exser-1.svg" alt="Рекламный ролик">
+                                <p>ВИДЕОМОНТАЖ<br>НА ЗАКАЗ</p>
+                            </a>
+                            <p>Монтаж роликов из предоставленных материалов</p>
+                        </div>
+
+                        <div class="extraservice__item" >
+                            <a href="#">
+                                <img src="./images/extra-services/exser-2.svg" alt="Выставка">
+                                <p>ВИДЕОМОНТАЖ<br>ОНЛАЙН</p>
+                            </a>
+                            <p>ВЫ РЕЖИССЁР!<br>Контролируйте процесс</p>
+                        </div>
+
+                        <div class="extraservice__item" >
+                            <a href="#">
+                                <img src="./images/extra-services/exser-3.svg" alt="Обучение">
+                                <p>ВИДЕОМОНТАЖ<br>24</p>
+                            </a>
+                            <p>Срочный видеомонтаж ролика за 24 часа!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -Секция Бриф- -->
+
+        <section class="section__brief">
+            <div class="brief__link">
+                <div class="brief__content">
+                    <div class="brief__icon">
+                        <img src="./images/video.svg" alt="">
+                    </div>
+                    <p class="brief__text">
+                        Заполните бриф или позвоните: <a href="mailto:+79626846545" class="default__link">+7(962) 684-65-45</a><br>
+                        и мы рассчитаем стоимость создания видеоролика
+                    </p>
+                    <a href="#" class="brief__btn">Заполнить БРИФ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- -Преджложение- -->
+
+        <section class="section__videdit">
+            <div class="container">
+                <div class="videdit">
+                    <div class="dash"></div>
+                    <div class="videdit__header">
+                        <h1>Видеосъёмка</h1>
+                    </div>
+                    <div class="videdit__columns">
+                        <div class="videdit__column">
+                            <div class="videdit__column-text">
+                                <p class="videdit__column-disc">
+                                    Видеостудия videomontage24 предлагает услуги по рекламной видеосъёмке, видеосъёмке мероприятий, выставок, семинаров, презентаций, спортивных соревнований и праздников.
+                                    <br> <br> 
+                                    У нас Вы можете заказать видеооператора с комплектом профессиональной аппаратуры, или целую команду для многокамерной видеосъёмки или проведения трансляций. Профессиональная видеосъёмка мероприятий на камеры 4К с высоким битрейтом сохранит моменты Вашего мероприятия в высоком качестве.
+                                </p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -Кооп услуги- -->
+
+        <section class="section__coopservices">
+            <div class="container">
+                <h2 class="coopservices__title">ВИДЕОСЪЁМКА КОРПОРАТИВНЫХ МЕРОПРИЯТИЙ</h2>
+                <div class="coopservices__grid">
+                
+                    <!-- -Карточка 1 -->
+                    <div class="coopservice-card">
+                        <img src="./images/testimonials/testimonial-1.jpg" alt="Видеосъёмка / оператор">
+                        <a href="#"><h3>Видеосъёмка / оператор</h3></a>
+                        <p>
+                            Корпортивная видеосъёмка мероприятий в Петербурге и Москве. Создание обзорного видеоролика, видеосюжет о мероприятии. Видеосъёмка мероприятий.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 2 -->
+                    <div class="coopservice-card">
+                        <img src="./images/testimonials/testimonial-2.jpg" alt="Рекламная видеосъёмка">
+                        <a href="#"><h3>Рекламная видеосъёмка</h3></a>
+                        <p>
+                            Студия videomontage24 предлагает видеосъёмку рекламных роликов, создание презентационных видеофильмов, многокамерную видеосъёмку корпоративных мероприятий.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 3- -->
+                    <div class="coopservice-card">
+                        <img src="./images/testimonials/testimonial-3.jpg" alt="Видеосъёмка корпоратива">
+                        <a href="#"><h3>Видеосъёмка корпоратива</h3></a>
+                        <p>
+                            Видеосъёмка корпоративного праздника, тимбилдинга.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 4- -->
+                    <div class="coopservice-card">
+                        <img src="./images/testimonials/testimonial-4.jpg" alt="Видеосъёмка корпоратива">
+                        <a href="#"><h3>РЕКЛАМНАЯ АЭРОСЪЁМКА</h3></a>
+                        <p>
+                            Наша компания предоставляет  услуги аэросъемки в СПб, Москве и других городах. Рекламная аэросъёмка с квадрокоптера производится в формате Full HD и 4K.  ВИДЕОСЪЁМКА С КВАДРОКОПТЕРА
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 5- -->
+                    <div class="coopservice-card">
+                        <img src="./images/testimonials/testimonial-5.jpg" alt="Видеосъёмка корпоратива">
+                        <a href="#"><h3>Видеосъёмка концертов и шоу</h3></a>
+                        <p>
+                            Видеосъёмка концертов, шоу-программ, выступлений музыкальных групп. Съёмка спектаклей и постановок.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section__coopservices">
+            <div class="container">
+                <h2 class="coopservices__title">видеосъёмка ЧАСТНЫХ праздников</h2>
+                <div class="coopservices__grid">
+                
+                    <!-- -Карточка 1 -->
+                    <div class="coopservice-card">
+                        <img src="./images/private party/private-1.jpg" alt="Видеосъёмка / оператор">
+                        <a href="#"><h3>Видеосъёмка Юбилея</h3></a>
+                        <p>
+                            Видеооператор на День рождения, праздники. Видеосъёмка юбилея в Петербурге
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 2 -->
+                    <div class="coopservice-card">
+                        <img src="./images/private party/private-2.jpg" alt="Рекламная видеосъёмка">
+                        <a href="#"><h3>Видеосъёмка выпускного</h3></a>
+                        <p>
+                            Видеосъёмка выпускных. Выпускной фильм для класса.презентационных видеофильмов, многокамерную видеосъёмку корпоративных мероприятий.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 3- -->
+                    <div class="coopservice-card">
+                        <img src="./images/private party/private-3.jpg" alt="Видеосъёмка корпоратива">
+                        <a href="#"><h3>Видеофильм о семье</h3></a>
+                        <p>
+                            Создание семейного видеофильма. В видеофильме расскажем историю Вашей семьи. Создаём фильмы о родителях, друзьях и близких. Напишем сценарий, выстроим интересный сюжет, запишем профессиональное интервью и создадим дизайнерские слайд-шоу. Создание памятного фильма и ролика на поминки.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 4- -->
+                    <div class="coopservice-card">
+                        <img src="./images/private party/private-4.jpg" alt="Видеосъёмка корпоратива">
+                        <a href="#"><h3>Видеоролик на Юбилей</h3></a>
+                        <p>
+                            Создание видеоролика на юбилей, день рождения.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+
+                    <!-- -Карточка 5- -->
+                    <div class="coopservice-card">
+                        <img src="./images/private party/private-5.jpg" alt="Видеосъёмка корпоратива">
+                        <a href="#"><h3>Видеосъёмка свадьбы</h3></a>
+                        <p>
+                            Видеосъёмка свадьбы, Оператор на свадьбу цена, создание свадебного видеофильма.
+                        </p>
+                        <a href="#">смотреть полностью »</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- -Секция: Выполнено проектов- -->
+        <section class="section__stats">
+            <div class="section__stats-bg"></div>
+            <div class="container">
+                <div class="stats">
+                <div class="dash"></div>
+                <h1 class="stats__title">ВЫПОЛНЕНО ПРОЕКТОВ</h1>
+
+                <div class="stats__grid">
+                    <!-- Карточка 1 -->
+                    <div class="stat">
+                    <div class="stat__label">Видеомонтаж на заказ</div>
+                    <div class="stat__number" data-target="423">0</div>
+                    <div class="stat__suffix">проектов</div>
+                    </div>
+
+                    <!-- Карточка 2 -->
+                    <div class="stat">
+                    <div class="stat__label">Видеосъёмка рекламы</div>
+                    <div class="stat__number" data-target="227">0</div>
+                    <div class="stat__suffix">проектов</div>
+                    </div>
+
+                    <!-- Карточка 3 -->
+                    <div class="stat">
+                    <div class="stat__label">Съёмка мероприятий</div>
+                    <div class="stat__number" data-target="396">0</div>
+                    <div class="stat__suffix">проектов</div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -Секция: Наши гарантии- -->
+        <section class="section__guarantees" id="guarantees">
+            <div class="container">
+                <div class="dash"></div>
+                    <h1 class="guar__title">НАШИ ГАРАНТИИ</h1>
+
+                <div class="guar">
+                    <div class="guar__viewport">
+                        <div class="guar__track">
+                        <!-- Слайд 1 -->
+                        <article class="guar__slide">
+                            <h3 class="guar__slide-title">СКОРОСТЬ ВЫПОЛНЕНИЯ РАБОТ</h3>
+                            <p class="guar__slide-text">
+                            Мы строго соблюдаем все оговоренные сроки по созданию видеороликов. 
+                            На изготовление ролика средней сложности потребуется 7–10 дней, 
+                            на видеофильм или сложный видеоролик — 3–4 недели, а заказав срочный монтаж — ролик будет готов в течение 24 часов.
+                            </p>
+                        </article>
+
+                        <!-- Слайд 2 -->
+                        <article class="guar__slide">
+                            <h3 class="guar__slide-title">ИНДИВИДУАЛЬНЫЙ ПОДХОД</h3>
+                            <p class="guar__slide-text">
+                                При создании видеороликов мы предлагаем как готовые по структуре решения, так и разработку полностью индивидуального сценария. Совместно с Вами выбираем наилучший формат подачи видео для достижения максимального результата.    
+                            </p>
+                        </article>
+
+                        <!-- Слайд 3 -->
+                        <article class="guar__slide">
+                            <h3 class="guar__slide-title">КЛИЕНТЫ НАС РЕКОМЕНДУЮТ</h3>
+                            <p class="guar__slide-text">
+                                Мы сделали ставку на качество и удобство сотрудничества, считаем рекомендации довольного заказчика самой лучшей рекламой. Большая часть наших новых клиентов приходят по рекомендации и обратившись однажды становятся постоянными!
+                            </p>
+                        </article>
+
+                        <!-- Слайд 4 -->
+                        <article class="guar__slide">
+                            <h3 class="guar__slide-title">ПРИВЛЕКАТЕЛЬНАЯ ЦЕНА</h3>
+                            <p class="guar__slide-text">
+                                - Видеосъёмка мероприятий от 4.000 руб./час <br>
+                                - Видеомонтаж ролика на заказ от 15.000 руб. <br>
+                                - Создание рекламного видеоролика от 50.000 руб. <br>
+                                - "Видеомонтаж 24" (срочно) по договорённости 
+                            </p>
+                        </article>
+
+                        <!-- Слайд 5 -->
+                        <article class="guar__slide">
+                            <h3 class="guar__slide-title">ОФИЦИАЛЬНАЯ ДЕЯТЕЛЬНОСТЬ</h3>
+                            <p class="guar__slide-text">
+                                Компания существует с с 2009 года, мы работаем по договору с предоставлением всех закрывающих документов. Оплата возможна как за наличный, так и по безналичному расчёту.
+                            </p>
+                        </article>
+                        </div>
+                    </div>
+
+                    <div class="guar__dots" ></div>
+                </div>
+            </div>
+            <div class="guar__cta">
+                <a href="#order" class="btn-guar">Заказать видеоролик</a>
+                <a href="#" class="guar__note">
+                    Нажимая кнопку Вы подтверждаете, что предоставляете Компании согласие на обработку Ваших персональных данных
+                </a>
+            </div>
+        </section>
+        
+        <!-- -Слоган- -->
+        <section class="section__hero">
+        <div class="hero__overlay"></div>
+            <div class="container hero__content">
+                <h2 class="hero__title">VIDEOMONTAGE 24</h2>
+                <p class="hero__slogan">БЫСТРО!<br>КАЧЕСТВЕННО!<br>В СРОК!</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__contacts">
+                <h3 class="footer__title">Контакты</h3>
+                <p><strong>Тел:</strong> <a href="tel:+79626846545">+7 (962) 684-65-45</a></p>
+                <p><strong>E-mail:</strong> <a href="mailto:9846545@mail.ru">9846545@mail.ru</a></p>
+
+                <div class="footer__socials">
+                    <a href="#" class="footer__social"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="footer__social"><i class="fab fa-vk"></i></a>
+                    <a href="#" class="footer__social"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer__social"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer__text">
+                видеосъёмка рекламы, создание видеоролика, заказ рекламного видеоролика, видеостудия услуги, заказать видеооператора спб, видеосъёмка рекламы, видеограф СПб заказать, многокамерная видеосъёмка, создание роликов цены, видеосъёмка интервью, аэросъёмка СПб, видеоролик для сайта, заказать ролик You Tube, создание ролика цена, , ролик для выставки, изготовление рекламных роликов, ролик для сайта, создание видеопрезентаций, заказ рекламного ролика, заказать фильм о компании, ролик о компании создание, видеомонтаж заказать, видеосъёмка  мероприятий, срочный видеомонтаж, студия монтажа видео, видеомонтаж на заказ, Создание корпоративных фильмов. 
+            </div>
+            <div class="footer__text">
+                видеоролик на свадьбу, ролик на юбилей, видеофильм на  годовщину, монтаж видео на заказ, создание видеороликов, видеофильм на юбилей, видеоролик из фотографий, видеосъёмка свадеб, видеооператор СПб, видеосъёмка выпускного, видео услуги заказать, услуги видеомонтажа, видеосъёмка свадьбы, видеосъёмка юбилея, заказать съёмку спб, заказать свадебное видео, оператор на свадьбу, свадебный фильм цена, видеомонтаж тревел роликов, монтаж видеофильма путешествия, монтаж роликов из отпуска, изготовление слайд-шоу
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
